@@ -2,7 +2,13 @@
 
 原名 Nano Access。首款測試相機為 DJI Osmo Nano。本軟件由第三方獨立開發。
 
-正式版尚在開發。現有公開的 0.1.1 是早期測試版，只能搜尋附近的相機訊號、檢查更新及回報問題。新功能將於通過真機與無障礙驗收後發佈。
+[下載最新公開測試版](https://github.com/iamnevillechen-max/nano-access-releases/releases/latest/download/NanoAccess.apk) · [更新說明與校驗值](https://github.com/iamnevillechen-max/nano-access-releases/releases/latest)
+
+Android 12 或以上。已安裝舊版可選「檢查更新」，毋須卸載。安裝包沿用 NanoAccess.apk。
+
+0.5.9 將相機、手機、系統支援的外接鏡頭和家中區域網絡的 RTSP 鏡頭整合到「連接鏡頭」。支援拍攝控制、預覽和相簿。Android 14 起可手動分享單鏡畫面。
+
+手機副本與相機原片分開確認。相機原片可能永久刪除，這項操作只做過模擬測試，請用可捨棄的檔案試用。新版真機拍攝、跨應用分享及 TalkBack 全程操作仍待驗證。
 
 [歷史版本](https://github.com/iamnevillechen-max/nano-access-releases/releases) · [公開回報問題](https://github.com/iamnevillechen-max/nano-access-releases/issues/new?template=feedback.md)
 
