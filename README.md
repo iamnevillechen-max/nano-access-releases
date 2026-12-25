@@ -6,7 +6,7 @@
 
 Android 12 或以上。已安裝舊版可按「檢查更新」，毋須卸載。安裝包沿用 NanoAccess.apk。
 
-這個軟件讓使用讀屏的人也能操作 DJI Osmo Nano 相機和 DJI Neo 2 無人機。每個按鈕都有文字，狀態由手機讀出。相機、無人機、手機鏡頭和麥克風可以一次按鍵一起錄。
+這個軟件讓使用讀屏的人也能操作 DJI Osmo Nano 相機和 DJI Neo 2 無人機。每個按鈕都有文字，狀態由手機讀出。相機、無人機、手機鏡頭、麥克風和另外的安卓手機可以一次按鍵一起錄。
 
 刪除設備裡的原片不能復原。大部分功能只在模擬環境測試過，還沒有用真的無人機驗證。第一次飛行請在空曠的地方，並請看得見的人在旁邊。
 
@@ -15,3 +15,5 @@ Android 12 或以上。已安裝舊版可按「檢查更新」，毋須卸載。
 公開回報請勿填寫配對碼、密碼、序號、位置或私人影像。
 
 通訊參考以下 MIT 授權的項目：[Osmosis](https://github.com/KonradIT/osmosis)（[授權](Osmosis-LICENSE.txt)）、[Osmo Client](https://github.com/luisreysan/osmo-client)（[授權](Osmo-Client-LICENSE.txt)）、[dji-neo2-lan-client](https://github.com/smichea/dji-neo2-lan-client)（[授權](Neo2-Client-LICENSE.txt)）、[neo-control](https://github.com/lslv1243/neo-control)（[授權](Neo-Control-LICENSE.txt)）、[action-multicam-remote](https://github.com/dstrat28/action-multicam-remote)（[授權](Multicam-Remote-LICENSE.txt)）。
+
+找人臉用 [YuNet](https://github.com/ShiqiYu/libfacedetection) 的網絡（[授權](YuNet-LICENSE.txt)）。「附近」的資料來自 © [OpenStreetMap](https://www.openstreetmap.org/copyright) 貢獻者（ODbL）。天氣來自 [Open-Meteo](https://open-meteo.com/)（CC BY 4.0）。
