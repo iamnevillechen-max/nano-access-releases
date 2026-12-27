@@ -10,9 +10,9 @@ NanoAccess-Hand.apk 是同一個軟件，多了一個無障礙服務，只在 DJ
 
 這個軟件讓使用讀屏的人也能操作 DJI Osmo Nano 相機和 DJI Neo 2 無人機。打開就是一個大按鈕「開始」，相機、無人機、手機鏡頭、麥克風和另外的安卓手機自己分工一起錄，按「結束」就收好。每個按鈕都有文字，狀態由手機讀出。
 
-拍好的片可以自動傳到自己的 Mac，電腦用手機的熱點上網也可以。電腦的收片程序是 [DJI-Desktop-Mac.zip](https://github.com/iamnevillechen-max/nano-access-releases/releases/latest/download/DJI-Desktop-Mac.zip)，裡面有說明。
+拍好的片可以自動傳到自己的 Mac，電腦用手機的熱點或者 USB 共享網絡也可以。看別的軟件或者鎖屏都會繼續，斷了就從斷的地方接着傳。電腦的收片程序是 [DJI-Desktop-Mac.zip](https://github.com/iamnevillechen-max/nano-access-releases/releases/latest/download/DJI-Desktop-Mac.zip)，裡面有說明。
 
-刪除設備裡的原片不能復原。大部分功能只在模擬環境測試過。真的 Osmo Nano 只試過連接和看畫面，無人機還沒有試過。第一次飛行請在空曠的地方，並請看得見的人在旁邊。
+刪除設備裡的原片不能復原。大部分功能只在模擬環境測試過。在真的設備上試過的有：連接 Osmo Nano、看畫面，和自動傳片到 Mac。無人機還沒有試過。第一次飛行請在空曠的地方，並請看得見的人在旁邊。
 
 [歷史版本](https://github.com/iamnevillechen-max/nano-access-releases/releases) · [公開回報問題](https://github.com/iamnevillechen-max/nano-access-releases/issues/new?template=feedback.md)
 
